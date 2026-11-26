@@ -1,0 +1,614 @@
+{
+  "review_only": true,
+  "approved_for_injection": false,
+  "retrieved": "2026-10-30",
+  "geometries": [
+    {
+      "id": "vampires_7h",
+      "title": "VAMPIRES 7h",
+      "centers_m": [
+        [
+          2.52145,
+          -1.5236
+        ],
+        [
+          2.9128,
+          1.66366
+        ],
+        [
+          1.43484,
+          1.0363
+        ],
+        [
+          1.63051,
+          2.62994
+        ],
+        [
+          -0.434472,
+          -2.77832
+        ],
+        [
+          -1.12974,
+          2.96885
+        ],
+        [
+          -2.80338,
+          0.747867
+        ]
+      ],
+      "hole_shape": "circle",
+      "hole_diameter_m": 1.0,
+      "frame": "Native g_x/g_y lists before IDL g_x reflection and empirical rotation; not detector or sky axes.",
+      "centers_source": "https://github.com/bdawg/MaskingPipelineBN/blob/7925aa040d1c2dfd4930750287872c7403de7e84/masking/templates/vampires/get_info_vamp7h.script",
+      "size_source": "https://www.naoj.org/Projects/SCEXAO/scexaoWEB/030openuse.web/040vampires.web/indexm.html",
+      "status": "Historical numeric geometry; current installation/orientation requires confirmation.",
+      "hole_size_note": "Official current radii doubled. Applying SAM-18 radius to original 18h is a review assumption; historical diameter not independently established."
+    },
+    {
+      "id": "vampires_9h",
+      "title": "VAMPIRES 9h",
+      "centers_m": [
+        [
+          2.34566,
+          -2.32015
+        ],
+        [
+          2.89982,
+          1.57361
+        ],
+        [
+          1.31399,
+          -1.51122
+        ],
+        [
+          -0.0871269,
+          -3.29813
+        ],
+        [
+          0.651761,
+          1.89356
+        ],
+        [
+          0.836483,
+          3.19148
+        ],
+        [
+          -1.96575,
+          -0.382337
+        ],
+        [
+          -3.18214,
+          -0.871325
+        ],
+        [
+          -2.81269,
+          1.72452
+        ]
+      ],
+      "hole_shape": "circle",
+      "hole_diameter_m": 0.64,
+      "frame": "Native g_x/g_y lists before IDL g_x reflection and empirical rotation; not detector or sky axes.",
+      "centers_source": "https://github.com/bdawg/MaskingPipelineBN/blob/7925aa040d1c2dfd4930750287872c7403de7e84/masking/templates/vampires/get_info_vamp9h.script",
+      "size_source": "https://www.naoj.org/Projects/SCEXAO/scexaoWEB/030openuse.web/040vampires.web/indexm.html",
+      "status": "Historical numeric geometry; current installation/orientation requires confirmation.",
+      "hole_size_note": "Official current radii doubled. Applying SAM-18 radius to original 18h is a review assumption; historical diameter not independently established."
+    },
+    {
+      "id": "vampires_18h",
+      "title": "VAMPIRES 18h",
+      "centers_m": [
+        [
+          0.821457,
+          2.34684
+        ],
+        [
+          -2.3496,
+          1.49034
+        ],
+        [
+          -2.54456,
+          2.55259
+        ],
+        [
+          1.64392,
+          3.04681
+        ],
+        [
+          2.73751,
+          -0.321102
+        ],
+        [
+          1.38503,
+          -3.31443
+        ],
+        [
+          -3.19337,
+          -1.68413
+        ],
+        [
+          3.05126,
+          0.560011
+        ],
+        [
+          -2.76083,
+          1.14035
+        ],
+        [
+          3.02995,
+          -1.91449
+        ],
+        [
+          0.117786,
+          3.59025
+        ],
+        [
+          -0.802156,
+          3.4214
+        ],
+        [
+          -1.47228,
+          -3.28982
+        ],
+        [
+          -1.95968,
+          -0.634178
+        ],
+        [
+          0.876319,
+          -3.13328
+        ],
+        [
+          -3.29085,
+          -1.153
+        ],
+        [
+          2.01253,
+          -1.5522
+        ],
+        [
+          -2.07847,
+          -2.57755
+        ]
+      ],
+      "hole_shape": "circle",
+      "hole_diameter_m": 0.324,
+      "frame": "Native g_x/g_y lists before IDL g_x reflection and empirical rotation; not detector or sky axes.",
+      "centers_source": "https://github.com/bdawg/MaskingPipelineBN/blob/7925aa040d1c2dfd4930750287872c7403de7e84/masking/templates/vampires/get_info_vamp18h.script",
+      "size_source": "https://www.naoj.org/Projects/SCEXAO/scexaoWEB/030openuse.web/040vampires.web/indexm.html",
+      "status": "Historical numeric geometry; current installation/orientation requires confirmation.",
+      "hole_size_note": "Official current radii doubled. Applying SAM-18 radius to original 18h is a review assumption; historical diameter not independently established."
+    },
+    {
+      "id": "vampires_18hNudged",
+      "title": "VAMPIRES 18hNudged",
+      "centers_m": [
+        [
+          0.626976,
+          2.42683
+        ],
+        [
+          -2.44537,
+          1.26497
+        ],
+        [
+          -2.74305,
+          2.30313
+        ],
+        [
+          1.37721,
+          3.20372
+        ],
+        [
+          2.79423,
+          -0.12141
+        ],
+        [
+          1.7403,
+          -3.15243
+        ],
+        [
+          -2.97534,
+          -1.97669
+        ],
+        [
+          3.0205,
+          0.956115
+        ],
+        [
+          -2.82048,
+          0.876526
+        ],
+        [
+          3.24076,
+          -1.59865
+        ],
+        [
+          -0.154672,
+          3.56563
+        ],
+        [
+          -1.12375,
+          3.33782
+        ],
+        [
+          -1.10577,
+          -3.40676
+        ],
+        [
+          -1.84999,
+          -0.811357
+        ],
+        [
+          1.21634,
+          -3.02179
+        ],
+        [
+          -3.12418,
+          -1.45761
+        ],
+        [
+          2.19284,
+          -1.33738
+        ],
+        [
+          -1.77857,
+          -2.75704
+        ]
+      ],
+      "hole_shape": "circle",
+      "hole_diameter_m": 0.324,
+      "frame": "Native g_x/g_y lists before IDL g_x reflection and empirical rotation; not detector or sky axes.",
+      "centers_source": "https://github.com/bdawg/MaskingPipelineBN/blob/7925aa040d1c2dfd4930750287872c7403de7e84/masking/templates/vampires/get_info_vamp18hNudged.script",
+      "size_source": "https://www.naoj.org/Projects/SCEXAO/scexaoWEB/030openuse.web/040vampires.web/indexm.html",
+      "status": "Historical numeric geometry; current installation/orientation requires confirmation.",
+      "hole_size_note": "Official current radii doubled. Applying SAM-18 radius to original 18h is a review assumption; historical diameter not independently established."
+    },
+    {
+      "id": "niriss",
+      "title": "JWST / NIRISS AMI",
+      "centers_m": [
+        [
+          -0.0,
+          -2.64
+        ],
+        [
+          2.28631,
+          0.0
+        ],
+        [
+          -2.28631,
+          -1.3200001
+        ],
+        [
+          2.28631,
+          1.3200001
+        ],
+        [
+          1.14315,
+          1.98
+        ],
+        [
+          -2.28631,
+          1.3200001
+        ],
+        [
+          -1.14315,
+          1.98
+        ]
+      ],
+      "hole_shape": "regular_hexagon",
+      "hole_flat_to_flat_m": 0.82,
+      "vertex_angle_deg": 0.0,
+      "hole_labels": [
+        "B4",
+        "C2",
+        "B5",
+        "B2",
+        "C1",
+        "B6",
+        "C6"
+      ],
+      "design_centers_m": [
+        [
+          0.0,
+          -2.64
+        ],
+        [
+          -2.28631,
+          0.0
+        ],
+        [
+          2.28631,
+          -1.3200001
+        ],
+        [
+          -2.28631,
+          1.3200001
+        ],
+        [
+          -1.14315,
+          1.98
+        ],
+        [
+          2.28631,
+          1.3200001
+        ],
+        [
+          1.14315,
+          1.98
+        ]
+      ],
+      "asbuilt_v2v3_centers_m": [
+        [
+          -0.0,
+          -2.64
+        ],
+        [
+          2.28631,
+          0.0
+        ],
+        [
+          -2.28631,
+          -1.3200001
+        ],
+        [
+          2.28631,
+          1.3200001
+        ],
+        [
+          1.14315,
+          1.98
+        ],
+        [
+          -2.28631,
+          1.3200001
+        ],
+        [
+          -1.14315,
+          1.98
+        ]
+      ],
+      "rotated_centers_m": [
+        [
+          2.64,
+          -0.0
+        ],
+        [
+          -0.0,
+          2.28631
+        ],
+        [
+          1.3200001,
+          -2.28631
+        ],
+        [
+          -1.3200001,
+          2.28631
+        ],
+        [
+          -1.98,
+          1.14315
+        ],
+        [
+          -1.3200001,
+          -2.28631
+        ],
+        [
+          -1.98,
+          -1.14315
+        ]
+      ],
+      "frame": "As-built primary V2/V3: design x reflected; flat-top hexagons per instrument paper Fig 8. Detector mapping kept separate.",
+      "centers_source": "https://github.com/spacetelescope/jwst/blob/1.12.5/jwst/ami/mask_definitions.py",
+      "size_source": "https://arxiv.org/abs/2210.17434",
+      "status": "Published ideal as-built model, consistent with STScI v1.12.5. No observation-specific CRDS reference selected."
+    },
+    {
+      "id": "sphere_irdis",
+      "title": "SPHERE / IRDIS",
+      "centers_m": [
+        [
+          -1.46,
+          2.87
+        ],
+        [
+          1.46,
+          2.87
+        ],
+        [
+          -2.92,
+          0.34
+        ],
+        [
+          -1.46,
+          -0.51
+        ],
+        [
+          -2.92,
+          -1.35
+        ],
+        [
+          2.92,
+          -1.35
+        ],
+        [
+          0,
+          -3.04
+        ]
+      ],
+      "hole_shape": "circle",
+      "hole_diameter_m": 1.0,
+      "frame": "July 2015 detector-projected coordinates, metres at primary.",
+      "centers_source": "https://www.eso.org/sci/libraries/SPIE2016/9907-102.pdf",
+      "size_source": "https://www.eso.org/sci/facilities/paranal/instruments/sphere/doc/VLT-MAN-SPH-14690-0430_P104.pdf",
+      "status": "Published July 2015 coordinates; nominal 1 m diameter only, exact per-channel diameter unresolved.",
+      "hole_size_note": "Manual p13 gives generic 1 m holes; not per-channel metrology. ZIMPOL earlier design literature gives 1.1 m; do not silently substitute."
+    },
+    {
+      "id": "sphere_ifs",
+      "title": "SPHERE / IFS",
+      "centers_m": [
+        [
+          -2.07,
+          2.71
+        ],
+        [
+          0.98,
+          3.27
+        ],
+        [
+          -3.11,
+          -0.2
+        ],
+        [
+          -1.43,
+          -0.81
+        ],
+        [
+          -2.79,
+          -1.96
+        ],
+        [
+          3.3,
+          -0.85
+        ],
+        [
+          0.58,
+          -3.17
+        ]
+      ],
+      "hole_shape": "circle",
+      "hole_diameter_m": 1.0,
+      "frame": "July 2015 detector-projected coordinates, metres at primary.",
+      "centers_source": "https://www.eso.org/sci/libraries/SPIE2016/9907-102.pdf",
+      "size_source": "https://www.eso.org/sci/facilities/paranal/instruments/sphere/doc/VLT-MAN-SPH-14690-0430_P104.pdf",
+      "status": "Published July 2015 coordinates; nominal 1 m diameter only, exact per-channel diameter unresolved.",
+      "hole_size_note": "Manual p13 gives generic 1 m holes; not per-channel metrology. ZIMPOL earlier design literature gives 1.1 m; do not silently substitute."
+    },
+    {
+      "id": "sphere_zimpol",
+      "title": "SPHERE / ZIMPOL",
+      "centers_m": [
+        [
+          3.06,
+          1.5
+        ],
+        [
+          3.02,
+          -1.6
+        ],
+        [
+          0.41,
+          3.09
+        ],
+        [
+          -0.51,
+          1.56
+        ],
+        [
+          -1.38,
+          3.12
+        ],
+        [
+          -1.48,
+          -3.07
+        ],
+        [
+          -3.22,
+          0.05
+        ]
+      ],
+      "hole_shape": "circle",
+      "hole_diameter_m": 1.0,
+      "frame": "July 2015 detector-projected coordinates, metres at primary.",
+      "centers_source": "https://www.eso.org/sci/libraries/SPIE2016/9907-102.pdf",
+      "size_source": "https://www.eso.org/sci/facilities/paranal/instruments/sphere/doc/VLT-MAN-SPH-14690-0430_P104.pdf",
+      "status": "Published July 2015 coordinates; nominal 1 m diameter only, exact per-channel diameter unresolved.",
+      "hole_size_note": "Manual p13 gives generic 1 m holes; not per-channel metrology. ZIMPOL earlier design literature gives 1.1 m; do not silently substitute."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "vampires_7h",
+      "holes": 7,
+      "baselines": 21,
+      "min_baseline_m": 1.6055984339803024,
+      "max_baseline_m": 5.789078241648148
+    },
+    {
+      "id": "vampires_9h",
+      "holes": 9,
+      "baselines": 36,
+      "min_baseline_m": 1.3109960845860678,
+      "max_baseline_m": 6.555005202093893
+    },
+    {
+      "id": "vampires_18h",
+      "holes": 18,
+      "baselines": 153,
+      "min_baseline_m": 0.5400013215724568,
+      "max_baseline_m": 7.143526122756184
+    },
+    {
+      "id": "vampires_18hNudged",
+      "holes": 18,
+      "baselines": 153,
+      "min_baseline_m": 0.5399965307629299,
+      "max_baseline_m": 7.1435193906435215
+    },
+    {
+      "id": "niriss",
+      "holes": 7,
+      "baselines": 21,
+      "min_baseline_m": 1.3200001,
+      "max_baseline_m": 5.280005181853522
+    },
+    {
+      "id": "sphere_irdis",
+      "holes": 7,
+      "baselines": 21,
+      "min_baseline_m": 1.6843990026119107,
+      "max_baseline_m": 6.087667862161996
+    },
+    {
+      "id": "sphere_ifs",
+      "holes": 7,
+      "baselines": 21,
+      "min_baseline_m": 1.7810390225932728,
+      "max_baseline_m": 6.4524104023225295
+    },
+    {
+      "id": "sphere_zimpol",
+      "holes": 7,
+      "baselines": 21,
+      "min_baseline_m": 1.7853010950537165,
+      "max_baseline_m": 6.454463571823766
+    }
+  ],
+  "source_diagram_checks": [
+    {
+      "mask": "vampires_7h",
+      "diagram_fit_scale": 1.0000053099087824,
+      "pair_distance_rms_m": 0.00191611041128078,
+      "note": "Digitised diagram check only; no coordinates inferred for simulation. Pair-distance spectrum is not a full registration."
+    },
+    {
+      "mask": "vampires_9h",
+      "diagram_fit_scale": 1.0000778290997066,
+      "pair_distance_rms_m": 0.00211884034842647,
+      "note": "Digitised diagram check only; no coordinates inferred for simulation. Pair-distance spectrum is not a full registration."
+    },
+    {
+      "mask": "vampires_18h",
+      "diagram_fit_scale": 0.9999200104046613,
+      "pair_distance_rms_m": 0.028222774717710186,
+      "note": "Digitised diagram check only; no coordinates inferred for simulation. Pair-distance spectrum is not a full registration."
+    },
+    {
+      "mask": "vampires_18hNudged",
+      "diagram_fit_scale": 0.9998968936511345,
+      "pair_distance_rms_m": 0.0017816092634757054,
+      "note": "Digitised diagram check only; no coordinates inferred for simulation. Pair-distance spectrum is not a full registration."
+    }
+  ]
+}

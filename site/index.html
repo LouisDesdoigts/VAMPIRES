@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VAMPIRES research laboratory</title>
+<style>body{font:18px/1.6 system-ui,sans-serif;max-width:850px;margin:48px auto;padding:0 24px;color:#182d3b;background:#f5f8fa}h1{line-height:1.15;font-size:42px}h2{margin-top:32px}a{color:#006b83}pre{background:#142b38;color:#e9f7ff;padding:22px;border-radius:10px;overflow:auto;font-size:15px}.notice{border-left:4px solid #b57616;padding:12px 18px;background:#fff1d7}.tag{color:#006b83;font-weight:650}footer{border-top:1px solid #ccd6dd;margin-top:36px;padding-top:18px;font-size:15px}</style>
+<p class="tag">Local computation · browser interface · no hosting account</p><h1>VAMPIRES polarimetric interferometry laboratory</h1>
+<p>Explore polarized sources, optical aberrations, atmospheric evolution and noisy detector measurements using dLux/JAX and VIRGIL.</p>
+<p class="notice"><strong>Research software in active development.</strong> This experimental simulator is not the official VAMPIRES reduction pipeline or a validated science product.</p>
+<h2>Run it on your computer</h2><p>This page is a guide. The simulator runs locally: Python performs the calculations and your browser shows the controls and plots. You do not need paid hosting or a GPU.</p>
+<p>Install Git and Python 3.12 or newer, then open a terminal:</p>
+<pre><code>git clone https://github.com/LouisDesdoigts/VAMPIRES.git
+cd VAMPIRES
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e .
+python run.py</code></pre>
+<p>On Windows, create the environment with <code>py -3 -m venv .venv</code> and activate it with <code>.venv\Scripts\Activate.ps1</code> in PowerShell. Development testing uses macOS/Python 3.14; other platforms need verification.</p>
+<p>The launcher opens <strong>http://127.0.0.1:8765/</strong>. Keep the terminal open; press Ctrl+C to stop. Next time, activate the environment and run <code>python run.py</code>. Installation downloads dependencies. Initial JAX compilation may take longer than subsequent calculations.</p>
+<h2>Your first experiment</h2><ol><li>Choose a point source and ideal optics with an NRM aperture.</li><li>Click <strong>Run</strong> to propagate, generate images and extract observables.</li><li>Open calibration and analysis to compare the predictions and measurements.</li><li>Try a Gaussian or disk, then add one instrumental effect at a time.</li><li>Enable photon/read noise to explore residuals and uncertainty estimates.</li></ol>
+<h2>Interpret results carefully</h2><p>Calibration and source fitting remain experimental. Spatially varying polarization and evolving atmosphere can defeat simple corrections. Error bars omit calibration uncertainty, and diagonal reduced chi-squared ignores correlations. Noise-free agreement is not a statistical validation.</p>
+<p><a href="https://github.com/LouisDesdoigts/VAMPIRES/blob/main/docs/local-guide.md">Read the short user guide</a> · <a href="https://github.com/LouisDesdoigts/VAMPIRES">Browse code and limitations</a></p>
+<footer>VAMPIRES research laboratory · Calculations stay on your own machine. No remote simulation service is provided.</footer></html>

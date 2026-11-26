@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nrm-splodge"
+version = "0.1.0"
+description = "First-principles JAX/dLux Fourier matched-filter NRM experiment"
+requires-python = ">=3.12"
+dependencies = ["jax==0.11.2", "dLux @ git+https://github.com/LouisDesdoigts/dLux.git@25a6cf20c38a5ea34352bf73bc2d555b2a09aa1a", "zodiax @ git+https://github.com/LouisDesdoigts/zodiax.git@769c98136aaea0fdd8b27bc771c1f18c8c2bb65c", "numpy>=2", "scipy>=1.13", "matplotlib>=3.8", "virgil-astro==0.4.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

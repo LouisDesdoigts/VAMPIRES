@@ -1,0 +1,139 @@
+{
+  "version": 3,
+  "source_kind": "virgil_components",
+  "star_profile": "point",
+  "star_pol": 0,
+  "star_angle": 0,
+  "disk_profile": "none",
+  "comp_profile": "none",
+  "aperture": "vampires_18hNudged",
+  "mask_diameter": 0.8,
+  "mask_rotation": 0,
+  "pupil_n": 256,
+  "image_n": 257,
+  "pixel_scale": 0.25,
+  "atm": 60,
+  "drift": 0,
+  "seed": 1,
+  "ncpa1": 40,
+  "ncpa2": -30,
+  "mode1": "defocus",
+  "mode2": "astigmatism",
+  "a": 0,
+  "b": 45,
+  "ret": 180,
+  "herror": 0,
+  "pbsangle": 0,
+  "effects": [
+    {
+      "stage": "middle",
+      "components": {
+        "zernikes": {
+          "enabled": true,
+          "count": 1,
+          "start": 8,
+          "coefficient": 35,
+          "std": 35,
+          "amplitude": 1,
+          "seed": 1
+        },
+        "differential": {
+          "enabled": true,
+          "count": 1,
+          "start": 6,
+          "std": 20,
+          "amplitude": 1,
+          "seed": 1,
+          "angle": 0,
+          "coefficient": 20
+        },
+        "polarizer": {
+          "enabled": true,
+          "angle": 20,
+          "loss": 0.1
+        },
+        "retarder": {
+          "enabled": true,
+          "angle": 15,
+          "retardance": 30
+        }
+      }
+    }
+  ],
+  "simulation_enabled": true,
+  "n_images": 16,
+  "evolve_atmosphere": false,
+  "photon_noise": true,
+  "exposure_electrons": 10000000.0,
+  "read_noise": 1,
+  "noise_seed": 42,
+  "visibility_floor": 0,
+  "armOptics": [
+    {
+      "stage": "cam1",
+      "components": {
+        "zernikes": {
+          "enabled": true,
+          "count": 1,
+          "start": 4,
+          "coefficient": 40,
+          "std": 40,
+          "amplitude": 1,
+          "seed": 1
+        },
+        "differential": {
+          "enabled": false,
+          "count": 8,
+          "start": 4,
+          "std": 20,
+          "amplitude": 1,
+          "seed": 1,
+          "angle": 0
+        },
+        "polarizer": {
+          "enabled": false,
+          "angle": 0,
+          "loss": 1
+        },
+        "retarder": {
+          "enabled": false,
+          "angle": 0,
+          "retardance": 180
+        }
+      }
+    },
+    {
+      "stage": "cam2",
+      "components": {
+        "zernikes": {
+          "enabled": true,
+          "count": 1,
+          "start": 6,
+          "coefficient": -30,
+          "std": 30,
+          "amplitude": 1,
+          "seed": 2
+        },
+        "differential": {
+          "enabled": false,
+          "count": 8,
+          "start": 4,
+          "std": 20,
+          "amplitude": 1,
+          "seed": 1,
+          "angle": 0
+        },
+        "polarizer": {
+          "enabled": false,
+          "angle": 0,
+          "loss": 1
+        },
+        "retarder": {
+          "enabled": false,
+          "angle": 0,
+          "retardance": 180
+        }
+      }
+    }
+  ]
+}

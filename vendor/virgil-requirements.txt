@@ -1,0 +1,12 @@
+virgil-astro==0.4.1
+numpyro==0.22.0
+jaxbessel==0.2.0
+blackjax==1.7.1
+optimistix==0.1.0
+nufftax==0.6.1
+astropy==8.0.2
+pyerfa==2.0.1.5
+astropy-iers-data==0.2026.11.9.0.35.9
+PyYAML==6.0.3
+multipledispatch==1.0.0
+tqdm==4.70.1
